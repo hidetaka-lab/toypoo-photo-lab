@@ -4,7 +4,7 @@ window.SCENES = [
     id: 'season', name: '季節の風景×トイプー', color: '#e0ad3e',
     kicker: 'SCENE 01 ／ 紅葉・大銀杏・旅先の風景と一緒に',
     lead: '犬も背景の季節感も伝わるように、背景を「ぼかしすぎない」のがコツです。紅葉や銀杏の形が分かる程度に絞ります。',
-    lens: ['TAMRON 28-50mm', 'SEL24240 70-135mm（背景を整理したいとき）'],
+    lens: ['TAMRON 28-75mm（28〜50mm側）', 'SEL24240（70〜135mm側で背景を整理）'],
     specs: [
       ['撮影モード', '<strong>A（絞り優先）</strong>'],
       ['絞り', '<strong>F4〜F5.6</strong>。犬に近づいた28mmならF5.6〜F8'],
@@ -34,7 +34,7 @@ window.SCENES = [
     id: 'bokeh', name: '背景ボケ・玉ボケ', color: '#d4633f',
     kicker: 'SCENE 02 ／ 犬を際立たせる',
     lead: 'ボケの大きさは「絞りを開く」「望遠にする」「犬に近づく」「背景を遠ざける」の4つで決まります。4つ全部をそろえると、とろけるボケになります。',
-    lens: ['TAMRON 75mm F2.8（最短0.38m）', 'SEL24240 200〜240mm（圧縮ボケ）'],
+    lens: ['TAMRON 28-75mm（75mm・F2.8）', 'SEL24240（200〜240mm側で圧縮ボケ）'],
     specs: [
       ['撮影モード', '<strong>A（絞り優先）</strong>'],
       ['絞り', '<strong>F2.8開放</strong>（TAMRON）。玉ボケを丸く保つならF2.8〜F4'],
@@ -64,7 +64,7 @@ window.SCENES = [
     id: 'action', name: '走る・遊ぶトイプー', color: '#8fae6b',
     kicker: 'SCENE 03 ／ 元気に動く一瞬を止める',
     lead: '小型犬のダッシュは想像以上に速く、足先や耳まで止めるには1/1600秒前後が必要です。シャッター速度を最優先にして、明るさはISO AUTOに任せます。',
-    lens: ['TAMRON 50-75mm（AFが速い）', 'SEL24240 100-200mm（晴天の広い場所）'],
+    lens: ['TAMRON 28-75mm（50〜75mm側・AFが速い）', 'SEL24240（100〜200mm側・晴天の広い場所）'],
     specs: [
       ['撮影モード', '<strong>M＋ISO AUTO</strong>（またはS）'],
       ['シャッター速度', '<strong>1/1600秒</strong>（最低1/1000秒）。ジャンプは1/2000秒'],
@@ -93,7 +93,7 @@ window.SCENES = [
     id: 'mist', name: '幻想的な自然', color: '#7fa7c9',
     kicker: 'SCENE 04 ／ 朝靄・光芒・滝・森',
     lead: '三脚に据えて、低ISO・F8〜F11で全体を緻密に写します。靄や霧は明るさに迷いやすいので、ブラケット撮影が保険になります。',
-    lens: ['TAMRON 28-35mm（全体）', 'SEL24240 100-240mm（光芒や山肌の切り取り）'],
+    lens: ['TAMRON 28-75mm（28〜35mm側で全体）', 'SEL24240（100〜240mm側で切り取り）'],
     specs: [
       ['撮影モード', '<strong>M</strong>（またはA）'],
       ['絞り', '<strong>F8〜F11</strong>（光芒をシャープにするならF11）'],
@@ -123,7 +123,7 @@ window.SCENES = [
     id: 'night', name: '夜景', color: '#9b8fd1',
     kicker: 'SCENE 05 ／ 街の灯り・イルミネーション',
     lead: '基本は三脚＋ISO100＋長秒露光です。手持ちの場合はF2.8のTAMRONで明るさを稼ぎます。',
-    lens: ['TAMRON 28-75mm（F2.8で手持ちも可）'],
+    lens: ['TAMRON 28-75mm（F2.8なら手持ちも可）'],
     specs: [
       ['撮影モード', '<strong>M</strong>'],
       ['三脚あり', '<strong>F8／ISO100／2〜30秒</strong>。街灯を光条（光の筋）にするならF11〜F16'],
@@ -151,7 +151,7 @@ window.SCENES = [
     id: 'stars', name: '星空', color: '#5e7fb8',
     kicker: 'SCENE 06 ／ 天の川・星景',
     lead: 'レンズはTAMRONの28mm・F2.8開放が最適です。星を点で写すには、シャッター速度を「500÷焦点距離」秒以内に抑えます。',
-    lens: ['TAMRON 28mm F2.8'],
+    lens: ['TAMRON 28-75mm（28mm・F2.8）'],
     specs: [
       ['撮影モード', '<strong>M</strong>'],
       ['絞り', '<strong>F2.8開放</strong>'],
@@ -182,7 +182,7 @@ window.SCENES = [
     id: 'food', name: 'レストランの料理', color: '#c98b5a',
     kicker: 'SCENE 07 ／ 旅先の食事・テーブルフォト',
     lead: '窓からの自然光で、斜め後ろ（半逆光）から光が当たる席が理想です。明るめの露出と、主役の一皿の手前にピントを置くのがコツです。',
-    lens: ['TAMRON 28mm（0.18mまで寄れる）〜50mm'],
+    lens: ['TAMRON 28-75mm（28〜50mm側・0.18mまで寄れる）'],
     specs: [
       ['撮影モード', '<strong>A（絞り優先）</strong>'],
       ['絞り', '一皿の主役：<strong>F2.8〜F4</strong>／テーブル全体・真上から：F5.6'],
