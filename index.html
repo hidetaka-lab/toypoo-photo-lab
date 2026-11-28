@@ -36,6 +36,7 @@
       <button role="tab" class="tab is-active" data-tab="guide" aria-selected="true" data-testid="tab-guide">撮影設定</button>
       <button role="tab" class="tab" data-tab="diagnose" aria-selected="false" data-testid="tab-diagnose">写真診断</button>
       <button role="tab" class="tab" data-tab="summary" aria-selected="false" data-testid="tab-summary">スキル判定</button>
+      <button role="tab" class="tab" data-tab="manual" aria-selected="false" data-testid="tab-manual">マニュアル</button>
     </nav>
   </div>
 </header>
@@ -123,6 +124,181 @@
     <div id="summary" data-testid="summary"></div>
   </section>
 
+  <!-- ===== Manual ===== -->
+  <section id="panel-manual" class="panel manual" role="tabpanel" hidden data-testid="panel-manual">
+    <div class="intro">
+      <h1>α7III 操作・写真設定マニュアル</h1>
+    </div>
+
+<p>機材:α7III / TAMRON 28-75mm F/2.8 Di III VXD G2(A063) / SONY FE 24-240mm F3.5-6.3 OSS(SEL24240)<br>作成日:2026-11-29</p>
+<div class="m-note">本書の数値のうち「推奨値」は、ソニー公式ヘルプガイドと一般的な撮影解説を参考に作成した<b>叩き台</b>です。iPhone 17の画作りを検証した資料は確認できていません。実写で微調整してください。メニュー番号はファームウェアで異なる場合があります。</div>
+<nav class="m-toc" aria-label="マニュアル目次"><b>目次</b><ol>
+<li><a href="#s1">初期設定の基本</a></li>
+<li><a href="#s2">iPhone風の写真設定</a></li>
+<li><a href="#s3">ピクチャープロファイル(PP)の考え方</a></li>
+<li><a href="#s4">朝靄・湖面リフレクション</a></li>
+<li><a href="#s5">レンズ別の使い分け</a></li>
+<li><a href="#s6">グリッド・水準器と構図</a></li>
+<li><a href="#s7">AF設定(動体・ペット・置きピン)</a></li>
+<li><a href="#s8">ファームウェア確認と更新</a></li>
+<li><a href="#s9">スマホでリモート撮影</a></li>
+<li><a href="#s10">撮影前チェックリスト</a></li>
+</ol></nav>
+
+<h2 id="s1">1. 初期設定の基本</h2>
+<div class="m-table"><table><tr><th>項目</th><th>設定</th><th>メモ</th></tr>
+<tr><td>ファイル形式</td><td>RAW+JPEG</td><td>JPEGは確認用、RAWは保険</td></tr>
+<tr><td>JPEG画質</td><td>ファイン以上</td><td></td></tr>
+<tr><td>色空間</td><td>sRGB</td><td></td></tr>
+<tr><td>ISO</td><td>AUTO(100〜6400)</td><td>低速限界は「スタンダード」</td></tr>
+<tr><td>測光</td><td>マルチ</td><td></td></tr>
+<tr><td>ホワイトバランス</td><td>オート(ホワイト優先)</td><td>風景は太陽光</td></tr>
+<tr><td>手ブレ補正</td><td>オン(三脚時はオフ)</td><td></td></tr>
+<tr><td>レンズ補正</td><td>周辺光量・倍率色収差・歪曲すべてオート</td><td></td></tr>
+</table></div>
+<h3>撮影設定の登録(MR)</h3>
+<p>設定を決めたら、MENU→撮影設定の登録(MR撮影設定1/2)で保存し、モードダイヤルの1/2/3から呼び出せます。例:1=スナップ(iPhone風)、2=風景(三脚)、3=動き物。</p>
+
+<h2 id="s2">2. iPhone風の写真設定</h2>
+<p>狙い:明るめ、彩度は自然、シャドウ持ち上げ、シャープ控えめ、被写界深度は深め。</p>
+<div class="m-table"><table><tr><th>項目</th><th>設定</th></tr>
+<tr><td>撮影モード</td><td>A(絞り優先)</td></tr>
+<tr><td>絞り</td><td>F5.6〜F8(人物・料理はF4〜F5.6)</td></tr>
+<tr><td>クリエイティブスタイル</td><td>スタンダード(コントラスト 0、彩度 +1、シャープネス -1)</td></tr>
+<tr><td>DRO</td><td>Lv2〜Lv3</td></tr>
+<tr><td>露出補正</td><td>+0.3前後</td></tr>
+<tr><td>フォーカス</td><td>AF-C、ワイド、顔/瞳検出オン</td></tr>
+<tr><td>焦点距離</td><td>28mm基準(iPhoneのメインカメラに近い画角)</td></tr>
+</table></div>
+<h3>調整の目安</h3>
+<ul><li>彩度が足りない:+2</li><li>派手すぎる:0に戻す</li><li>暗部がつぶれる:DROを強める、または露出補正を+0.7まで</li><li>硬い:シャープネス -2</li></ul>
+<div class="m-note">背景をボカしたくないときは、被写体から離れて絞ります。近いと28mmでも背景が大きくボケます。</div>
+
+<h2 id="s3">3. ピクチャープロファイル(PP)の考え方</h2>
+<ul>
+<li>PP1〜PP10は、色・階調・ディテールの設定を保存する「枠(スロット)」の番号です。</li>
+<li>PP2は[Still]ガンマの設定例、PP3は[ITU709]ガンマの自然な色合いの設定例です。PP7〜PP9はS-Log用です。</li>
+<li>MENU→撮影設定1→[ピクチャープロファイル]で選択・変更します。</li>
+<li>PPを使うと、クリエイティブスタイルは効きません。どちらか一方です。</li>
+<li>静止画のJPEG中心なら、<b>クリエイティブスタイルで十分</b>です。動画も同じ色味にしたいときにPPを使います。</li>
+</ul>
+<h3>PP3ベースのiPhone風案(推定値)</h3>
+<div class="m-table"><table><tr><th>項目</th><th>設定</th></tr>
+<tr><td>ベース</td><td>PP3の内容を確認し、別の枠(PP4など)に同じ値を手入力して保存</td></tr>
+<tr><td>ガンマ</td><td>ITU709</td></tr>
+<tr><td>ブラックレベル</td><td>+3〜+5</td></tr>
+<tr><td>ブラックガンマ</td><td>範囲:ワイド、レベル:+10〜+15</td></tr>
+<tr><td>カラーモード</td><td>Pro(またはITU709マトリクス)</td></tr>
+<tr><td>彩度</td><td>+3〜+5</td></tr>
+<tr><td>ディテール</td><td>-1〜-2</td></tr>
+</table></div>
+<div class="m-note">PP枠の初期値は変更されている場合があります。選んだあとにガンマとカラーモードを必ず確認してください。</div>
+
+<h2 id="s4">4. 朝靄・湖面リフレクション</h2>
+<div class="m-table"><table><tr><th>項目</th><th>設定</th></tr>
+<tr><td>モード</td><td>M(またはA)、三脚使用</td></tr>
+<tr><td>絞り</td><td>F8〜F11(光芒を出すならF11〜F16)</td></tr>
+<tr><td>ISO</td><td>100固定</td></tr>
+<tr><td>シャッター速度</td><td>靄を止める:1/125秒以上 / 靄を流す:数秒。中間の速度は避ける</td></tr>
+<tr><td>ホワイトバランス</td><td>太陽光</td></tr>
+<tr><td>露出補正</td><td>要確認(0から開始。靄が灰色なら+、白飛びなら-0.3〜-0.7)</td></tr>
+<tr><td>手ブレ補正</td><td>三脚時はオフ。2秒タイマーかスマホリモート</td></tr>
+<tr><td>焦点距離</td><td>全体は24〜35mm、切り取りは100〜240mm(SEL24240)</td></tr>
+<tr><td>フォーカス</td><td>MF+ピント拡大</td></tr>
+<tr><td>ファイル形式</td><td>RAW+JPEG、±1段のブラケット推奨</td></tr>
+</table></div>
+<ul>
+<li>逆光の位置から撮ると光芒がきれいに出ます。</li>
+<li>三脚を低くすると、靄と水面の反射が多く入ります。</li>
+<li>靄のピークは日の出から約30分です。早めに到着します。</li>
+<li>水鏡は風のない夜明け前〜早朝が狙い目です。</li>
+<li>情報源で露出補正の方向が割れています。ヒストグラムを見て決めます。</li>
+<li>三脚は通行の妨げにならない位置で使います。</li>
+</ul>
+
+<h2 id="s5">5. レンズ別の使い分け</h2>
+<div class="m-table"><table><tr><th>レンズ</th><th>特徴</th><th>向く撮影</th></tr>
+<tr><td>TAMRON 28-75mm F/2.8 G2(A063)</td><td>F2.8通しで明るい。最短撮影距離は広角端0.18m、望遠端0.38m</td><td>日常スナップ、料理、室内、iPhone風、風景</td></tr>
+<tr><td>SONY FE 24-240mm F3.5-6.3 OSS(SEL24240)</td><td>光学10倍。最短撮影距離は0.5m〜0.8m。約780g。OSS搭載</td><td>旅行、イベント、遠景の切り取り、荷物を減らしたいとき</td></tr>
+</table></div>
+<ul>
+<li>SEL24240は暗所と接写に弱いので、室内・夜景・料理はタムロンを使います。</li>
+<li>SEL24240の望遠側は、F6.3〜F8に絞り、シャッター速度は1/250秒以上を目安にします。</li>
+</ul>
+
+<h2 id="s6">6. グリッド・水準器と構図</h2>
+<h3>グリッドラインを常時表示</h3>
+<ol><li>MENU→撮影設定2→[グリッドライン]</li><li>[3分割]を選ぶ(初期値は「切」)</li></ol>
+<h3>電子水準器を表示</h3>
+<ol><li>MENU→撮影設定2→[DISPボタン]→[背面モニター](ファインダーも同様)</li><li>[水準器]にチェックを入れて[実行]</li><li>撮影中にDISPボタンで表示を切り換える。水平のときは緑色になる</li></ol>
+<div class="m-note">水準器の画面でグリッドが同時に出るかは、実機で確認してください。</div>
+<h3>犬の目を交点に置く練習</h3>
+<ul><li>視線の先に余白ができるよう、手前の交点に目を置きます。</li><li>フォーカスエリアをフレキシブルスポットにして、ジョイスティックで目の位置に動かします。</li></ul>
+<h3>基本構図</h3>
+<div class="m-table"><table><tr><th>構図</th><th>特徴</th><th>向く被写体</th></tr>
+<tr><td>三分割</td><td>線・交点に被写体。万能</td><td>風景、人物、犬</td></tr>
+<tr><td>日の丸</td><td>中央配置で主役を強調</td><td>料理、ペット</td></tr>
+<tr><td>対角線</td><td>斜めで動きと奥行き</td><td>道、テーブル</td></tr>
+<tr><td>三角</td><td>安定感</td><td>山、建物</td></tr>
+<tr><td>シンメトリー</td><td>左右/上下対称。水平が重要</td><td>水鏡、建築</td></tr>
+<tr><td>二分割</td><td>2要素を均等に</td><td>空と水面</td></tr>
+<tr><td>額縁</td><td>手前の枠で囲む</td><td>旅行風景</td></tr>
+<tr><td>放射線</td><td>中心から広がる線</td><td>光芒、並木</td></tr>
+</table></div>
+
+<h2 id="s7">7. AF設定(動体・ペット・置きピン)</h2>
+<h3>動く人・ペットを追い続ける</h3>
+<ol>
+<li>MENU→撮影設定1→[フォーカスモード]→AF-C</li>
+<li>[フォーカスエリア]:不規則な動きはワイド/ゾーン、予測できるならフレキシブルスポット</li>
+<li>人:[顔/瞳AF設定]の検出対象を[人物]にし、[ロックオンAF]を併用</li>
+<li>ペット:検出対象を[動物]にする(ver.3.00以降。動物瞳AF)</li>
+</ol>
+<div class="m-warn">検出対象が[動物]のとき、ロックオンAFは選べません。ゾーンやワイドで追います。</div>
+<ul><li>走る犬:1/2000秒、F2.8〜F4、連写Hiを目安にし、後から選ぶ運用がおすすめです。</li><li>AF-ONボタンに押す間のカスタム設定呼出を割り当てると、1回で呼び出せます。</li></ul>
+<h3>位置(距離)で合わせる:置きピン</h3>
+<ol><li>[フォーカスモード]をマニュアルフォーカスにする</li><li>フォーカスリングで距離表示を見ながら、被写体が通る位置に合わせる</li><li>絞りF5.6〜F8、広角(28mm)で外れにくくする</li><li>被写体が目印に入ったら連写</li></ol>
+
+<h2 id="s8">8. ファームウェア確認と更新</h2>
+<h3>確認</h3>
+<p>MENU→セットアップ(セットアップ7)→[バージョン表示]→[ボディー]。Ver.3.00以降なら動物対応のリアルタイム瞳AFが入っています。最新はVer.4.04で、Ver.4.03以下が更新対象です。</p>
+<h3>更新手順(Windows)</h3>
+<ol>
+<li>メモリーカードを抜き、満充電のバッテリーを入れる(縦位置グリップは外す)</li>
+<li>MENU→セットアップ4→[USB接続]を[マスストレージ]にする</li>
+<li>ソニーのサポートページからアップデートファイル(約323MB)をダウンロードして実行</li>
+<li>カメラの電源を入れ、付属のUSBケーブルでパソコンとつなぐ</li>
+<li>画面の指示で「次へ」。更新は約10分で、電源OFF・ケーブル抜きは厳禁</li>
+<li>再起動後、バージョン表示でVer.4.04を確認</li>
+</ol>
+<div class="m-warn">Ver.3.10以前から更新するとFTP転送設定が初期化されます。Macはmac OS版のページを使います。</div>
+
+<h2 id="s9">9. スマホでリモート撮影</h2>
+<ol>
+<li>スマホにImaging Edge Mobileをインストール(機種によってはCreators' Appを使う)</li>
+<li>MENU→ネットワーク→[スマートフォン操作設定]→[スマートフォン操作]を[入]</li>
+<li>同じメニューの[接続]でQRコードを表示</li>
+<li>アプリの[QRコード読取り]で読み取り、スマホのWi-Fiをカメラにつなぐ</li>
+<li>リモート撮影画面で、ライブビューを見ながらシャッターを押す</li>
+</ol>
+<ul><li>QRが使えないときは、SSIDとパスワードを手入力します。</li><li>Bluetooth設定([ネットワーク]→[Bluetooth設定])でペアリングすると、カメラOFFからの転送などが使えます。</li><li>つながらないときは、ペアリング登録を両側で削除してやり直し、スマホを再起動します。</li><li>Wi-Fi接続中は電池の消耗が増えます。</li></ul>
+
+<h2 id="s10">10. 撮影前チェックリスト</h2>
+<ul class="m-check">
+<li>□ バッテリー満充電+予備、SDカード空き確認</li>
+<li>□ ファイル形式 RAW+JPEG</li>
+<li>□ グリッド3分割、水準器をDISPに登録</li>
+<li>□ 用途に合わせたMR(1/2/3)を選択</li>
+<li>□ 手ブレ補正(三脚時はオフ)</li>
+<li>□ フォーカスモード・顔/瞳AF対象(人物/動物)</li>
+<li>□ 露出補正が前回のまま残っていないか</li>
+<li>□ レンズ補正オート、レンズ表面の汚れ</li>
+<li>□ 三脚・リモート(スマホ/タイマー)の準備(朝靄撮影時)</li>
+</ul>
+<p class="m-src">出典:ソニー公式ヘルプガイド(α7III)、ソニーサポート、タムロン・ソニーの製品ページ、各種撮影解説サイト。数値の一部は筆者の推定値です。</p>
+
+  </section>
+
   <footer class="foot">
     <p>診断は画像の明るさ・エッジ・色の数値とEXIFの撮影設定からの目安です。犬の表情やシャッターチャンス、作品としての意図は評価できません。</p>
   </footer>
@@ -131,5 +307,445 @@
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="./scenes.js"></script>
 <script src="./app.js"></script>
-</body>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  const DEFAULT_LINE_HEIGHT = 16;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  const PICK_CAPABILITIES = ["pick"];
+  const PICK_CHAIN_LENGTH = 4;
+  const PICK_MAX_TEXT_CHARS = 120;
+  const PICK_MAX_HTML_CHARS = 300;
+
+  function truncate(value, maxChars) {
+    return value.length > maxChars ? value.slice(0, maxChars - 1) + "…" : value;
+  }
+
+  function isPickableElement(element) {
+    return (
+      element instanceof Element &&
+      element !== document.documentElement &&
+      element !== document.body
+    );
+  }
+
+  function resolvePickTarget(x, y) {
+    if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
+    const element = document.elementFromPoint(x, y);
+    return isPickableElement(element) ? element.closest("svg") || element : null;
+  }
+
+  function pickLabel(element) {
+    if (element.id) return element.localName + "#" + element.id;
+    return [element.localName].concat(Array.from(element.classList).slice(0, 2)).join(".");
+  }
+
+  // Only attributes that help find the element in source. data-* values and URL
+  // query strings or fragments can carry tokens.
+  const PICK_ATTRIBUTES = new Set([
+    "id",
+    "class",
+    "name",
+    "type",
+    "role",
+    "alt",
+    "aria-label",
+    "href",
+    "src",
+  ]);
+
+  function pickAttributeValue(attribute) {
+    return attribute.name === "href" || attribute.name === "src"
+      ? attribute.value.split(/[?#]/)[0]
+      : attribute.value;
+  }
+
+  function describePickElement(element) {
+    const chain = [];
+    for (
+      let current = element;
+      isPickableElement(current) && chain.length < PICK_CHAIN_LENGTH;
+      current = current.parentElement
+    ) {
+      chain.unshift(current);
+    }
+    const attributes = Array.from(element.attributes)
+      .filter((attribute) => PICK_ATTRIBUTES.has(attribute.name))
+      .map((attribute) => ` ${attribute.name}="${pickAttributeValue(attribute).replace(/"/g, "&quot;")}"`)
+      .join("");
+    const text = (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim();
+    return {
+      chain: chain.map(pickLabel),
+      html: truncate(`<${element.localName}${attributes}>`, PICK_MAX_HTML_CHARS),
+      text: text ? truncate(text, PICK_MAX_TEXT_CHARS) : undefined,
+    };
+  }
+
+  // Hover asks once per frame, and innerText on a large section forces layout,
+  // so only the rect is re-read while the pointer stays on the same element.
+  // Clicks ask for fresh details since the page may have changed the element.
+  let lastPick = null;
+
+  function describePickTarget(element, fresh) {
+    if (fresh || lastPick?.element !== element) {
+      lastPick = { element, details: describePickElement(element) };
+    }
+    const rect = element.getBoundingClientRect();
+    return {
+      rect: { x: rect.left, y: rect.top, width: rect.width, height: rect.height },
+      ...lastPick.details,
+    };
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+      capabilities: PICK_CAPABILITIES,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_PICK") {
+      const element = resolvePickTarget(event.data.x, event.data.y);
+      postToTrustedTop({
+        type: "INLINE_EDIT_PICK_RESULT",
+        seq: event.data.seq,
+        target: element ? describePickTarget(element, event.data.fresh === true) : null,
+      });
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_BY") {
+      const { deltaX, deltaY, deltaMode } = event.data;
+      if (!scrollForwarding || !Number.isFinite(deltaX) || !Number.isFinite(deltaY)) return;
+      if (deltaMode !== 0 && deltaMode !== 1 && deltaMode !== 2) return;
+      const lineHeight =
+        parseFloat(getComputedStyle(document.documentElement).lineHeight) || DEFAULT_LINE_HEIGHT;
+      const scaleX = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerWidth : 1;
+      const scaleY = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerHeight : 1;
+      // The selection overlay receives the wheel event instead of this iframe.
+      // Instant scrolling preserves trackpad deltas even on smooth-scroll sites.
+      window.scrollBy({ left: deltaX * scaleX, top: deltaY * scaleY, behavior: "instant" });
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
 </html>
